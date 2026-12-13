@@ -12,7 +12,7 @@ Learning in public. Documenting everything here and on LinkedIn.
 - Goal: Get a remote job abroad as a Mobile AI Developer
 
 ## 🔗 Follow my journey
-- LinkedIn: https://www.linkedin.com/in/fabiomagnno
+- LinkedIn: https://www.linkedin.com/in/fabiom4gnnoai
 - Learning in Public Post: [Day 04 - Triangle Classifier](https://www.linkedin.com/feed/update/urn:li:activity:7537996226936397824/)
 
 ## 🛠️ Tools
