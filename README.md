@@ -1,4 +1,4 @@
-# algorithms-phase-1
+# algorithms-phase-0
 
 My journey to become a Mobile AI Developer.
 
