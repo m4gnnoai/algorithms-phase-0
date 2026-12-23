@@ -1,4 +1,4 @@
-algoritmo "CalculatorRevision"
+algoritmo "CalculatorReview"
 var
    number1, number2, operationResult: Real
    operation: Inteiro
