@@ -1,4 +1,4 @@
-algoritmo "countingToStep"
+algoritmo "CountingToStep"
 var
    counter, value, step: Inteiro
 
