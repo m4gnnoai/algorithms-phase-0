@@ -10,5 +10,6 @@ inicio
             sum <- sum + value
             escreva ("Do you want to continue? [Y/N] ")
             leia (answer)
-      ate (answer = N)
+      ate (answer = "N")
+      escreval ("The sum of all the values entered is: ", sum)
 fimalgoritmo
